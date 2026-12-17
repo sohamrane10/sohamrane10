@@ -69,9 +69,9 @@ A computer vision application that translates Indian Sign Language gestures into
 
 Built and contributed to three connected HR products:
 
-- **RossAI** — recruitment intelligence, CV parsing, candidate scoring, interview questions, and AI-assisted job content
-- **Ross Dashboard** — role-based recruitment workflows and protected operations tools
-- **Ross AI Assistant** — policy-aware company chat with contextual document knowledge
+- **RossAI** - recruitment intelligence, CV parsing, candidate scoring, interview questions, and AI-assisted job content
+- **Ross Dashboard** - role-based recruitment workflows and protected operations tools
+- **Ross AI Assistant** - policy-aware company chat with contextual document knowledge
 
 **Technologies:** Python, Flask, React, Supabase, PostgreSQL, JWT, Groq Cloud, Perplexity Sonar, NLTK, REST APIs
 
@@ -147,7 +147,8 @@ Additional internships include Python development, machine learning, and AI-ML v
 
 **Bachelor of Engineering — Artificial Intelligence & Data Science**  
 Datta Meghe College of Engineering, University of Mumbai  
-2022 – 2026 · CGPA: **7.83 / 10**
+2022 – 2026 
+CGPA: **7.83**
 
 ---
 
